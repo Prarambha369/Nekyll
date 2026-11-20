@@ -2,13 +2,12 @@
 # frozen_string_literal: true
 
 Gem::Specification.new do |spec|
-  spec.name = "tonic-starter"
+  spec.name = "nekyll"
   spec.version = "0.1.0"
-  spec.authors = [""]
-  spec.email = [""]
+  spec.authors = ["Prarambha369"]
 
-  spec.summary = ""
-  spec.homepage = ""
+  spec.summary = "A minimal Jekyll theme inspired by the colors of Nepal."
+  spec.homepage = "https://github.com/Prarambha369/Nekyll"
 
   spec.files = `git ls-files -z`.split("\x0").select { |f| f.match(%r!^(assets|_layouts|_includes|_sass|LICENSE|README|_config\.yml|404\.md)!i) }
 

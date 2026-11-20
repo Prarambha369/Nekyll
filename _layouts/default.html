@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.lang | default: 'en' }}">
 <head>
   {% include head.html %}
 </head>
 <body>
   <header>
-    <h1>{{ site.title }}</h1>
+    <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
   </header>
   <main>
     {{ content }}
   </main>
   <footer>
-    <p>&copy; {{ site.title }} - {{ site.description }}</p>
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }} &mdash; {{ site.description }}</p>
   </footer>
 </body>
 </html>
